@@ -1,4 +1,4 @@
-## Bengio Neural Probabilistic Language Model
+# Bengio Neural Probabilistic Language Model
 
 Implementation of the Neural Probabilistic Language Model proposed by Yoshua Bengio et al. in the 2003 paper - A Neural Probabilistic Language Model.
 
@@ -17,10 +17,10 @@ The implementation consists of:
 - A linear pathway (Path A).
 - A non-linear pathway (Path B) consisting of tanh introducing the non-linearity.
 
-# Non-Linearity created by tanh:
+## Non-Linearity created by tanh:
 - The function tanh changes values rapidly when input is near 0, but grows slowly when values become larger. This is already an advantage over linear function.
-- tanh is non-linear, i.e. $$ tanh(a)+tanh(b)!=tanh(a+b) $$
-- All these effects due to tanh enable it to learn the relationships between the $$ n-1 $$ context words instead of independent contributions like the linear path.
+- tanh is non-linear, i.e. $tanh(a)+tanh(b)!=tanh(a+b)$
+- All these effects due to tanh enable it to learn the relationships between the $n-1$ context words instead of independent contributions like the linear path.
 
 ## References
 
