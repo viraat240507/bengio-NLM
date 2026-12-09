@@ -17,6 +17,11 @@ The implementation consists of:
 - A linear pathway (Path A).
 - A non-linear pathway (Path B) consisting of tanh introducing the non-linearity.
 
+# Non-Linearity created by tanh:
+- The function tanh changes values rapidly when input is near 0, but grows slowly when values become larger. This is already an advantage over linear function.
+- tanh is non-linear, i.e. $$ tanh(a)+tanh(b)!=tanh(a+b) $$
+- All these effects due to tanh enable it to learn the relationships between the $$ n-1 $$ context words instead of independent contributions like the linear path.
+
 ## References
 
 Bengio et al. (2003), [A Neural Probabilistic Language Model](https://www.jmlr.org/papers/v3/bengio03a.html).
