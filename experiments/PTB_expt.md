@@ -14,7 +14,7 @@
 ## 3. Experiment 1: Evaluate the Model on the Validation dataset
 
 
-### Results
+### Results:
 | Epochs | Training Loss | Validation Loss | Validation Perplexity |
 |:---:|:---------------:|:---------------:|:---------------:|
 | 5 | 4.775852120448628 | 5.4499292328043 | 232.74169921875 |
@@ -22,8 +22,9 @@
 | 25 | 3.9156978760039176 | 5.81249814907369 | 334.4535827636719 |
 | 50 | 3.641801513615964 | 6.178873951341501 | 482.44842529296875 |
 
+<br>
 
-### Plots
+### Plots:
 
 #### a. Training vs Validation Loss
 
@@ -33,5 +34,5 @@
 
 <img src="../results/perplexity_curve.png" width="600">
 
-### Observations
+### Observations:
 As training progressed, training loss continued to decrease while validation loss and validation perplexity increased, indicating Overfitting.
