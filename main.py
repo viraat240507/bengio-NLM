@@ -1,6 +1,6 @@
 import torch
 from src.model import NeuralLM
-from src.data import X,Y,vocab
+from src.syn_data import X,Y,vocab,idx2word
 
 embedding_dim=10
 context_size=len(X[0])
@@ -15,7 +15,10 @@ model=NeuralLM(vocab_size=len(vocab),
 optimizer=torch.optim.Adam(model.parameters(), lr=0.01)
 
 # call the fit method
-logits, loss_history=model.fit(context_ids=X, epochs=50, targets=Y, optimizer=optimizer)
+logits, loss_history=model.fit(context_ids=X, 
+                               epochs=50, 
+                               targets=Y, 
+                               optimizer=optimizer)
 
 predicted_ids=torch.argmax(logits, dim=1)
 predicted_words=[idx2word[idx.item()] for idx in predicted_ids]
