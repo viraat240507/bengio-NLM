@@ -28,11 +28,11 @@
 
 #### a. Training vs Validation Loss
 
-<img src="../results/loss_curve.png" width="700">
+<img src="../results/loss_curve.png" width="800">
 
 #### b. Validation Perplexity
 
-<img src="../results/perplexity_curve.png" width="700">
+<img src="../results/perplexity_curve.png" width="800">
 
 ### Observations:
 As training progressed, training loss continued to decrease while validation loss and validation perplexity increased, indicating Overfitting.
