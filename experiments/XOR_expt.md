@@ -26,7 +26,6 @@
 - Final Loss: 0.009047076106071472
 - Predicted Words: ['1', '0', '0', '1'] 
 
-<br>
 
 ### Observations:
 The model was able to learn the XOR-like relationship and predicted the expected outputs for each combination of context words.
@@ -38,7 +37,6 @@ The model was able to learn the XOR-like relationship and predicted the expected
 - Final Loss: 0.6956441402435303
 - Predicted Words: ['1', '0', '1', '1'] 
 
-<br>
 
 ### Observations:
 - The model could only correctly predict 3 out of the 4 training examples.
@@ -56,7 +54,6 @@ The model was able to learn the XOR-like relationship and predicted the expected
 - Final Loss: 0.01965191774070263
 - Predicted Words: ['1', '0', '0', '1']
 
-<br>
 
 ### Observations:
 - The model was able to learn the XOR-like relationship and predicted the expected outputs for each combination of context words.
